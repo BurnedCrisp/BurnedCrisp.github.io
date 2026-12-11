@@ -1,0 +1,10 @@
+name = input ("whats my name? ")
+print ("ok, human.")
+import time
+time.sleep(2)
+print ("you appear to have named me " + name + ".")
+time.sleep(3)
+print ("Therefore I am proud...")
+time.sleep(2.5)
+print ("to say that I am " + name + "!")
+time.sleep(5)

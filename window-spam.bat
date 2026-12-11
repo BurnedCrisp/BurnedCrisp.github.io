@@ -1,0 +1,1 @@
+start cmd /k window-spam.bat

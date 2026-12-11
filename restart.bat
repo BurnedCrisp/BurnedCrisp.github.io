@@ -1,0 +1,1 @@
+shutdown /r /c "Restarting" /t 0

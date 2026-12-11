@@ -1,0 +1,4 @@
+@echo off
+powershell -Command "Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('hi dude. i just want to take twenty-three billion four hundred seventy-eight million one hundred ninety thousand six hundred eleven hours of your time talking about goofy stuff.')"
+powershell -Command "Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('haha, just kidding, this batch file was constructed by a i but modified by gabe because gabe is too stupid to write his own code.')"
+powershell -Command "Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak('anyway i think you should stop playing with gabes computer and go do your work you absolute chudnut.')"
